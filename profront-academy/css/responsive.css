@@ -1,0 +1,886 @@
+/* ===== EXTRA LARGE DEVICES (1200px and up) ===== */
+@media screen and (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }
+}
+
+/* ===== LARGE DEVICES (992px - 1199px) ===== */
+@media screen and (max-width: 1199px) {
+    .container {
+        max-width: 960px;
+    }
+
+    h1.display-3 {
+        font-size: 3rem;
+    }
+
+    h1.display-4 {
+        font-size: 2.5rem;
+    }
+
+    h2.display-5 {
+        font-size: 2rem;
+    }
+
+    .hero-section {
+        min-height: auto;
+        padding: 4rem 0;
+    }
+
+    .course-card .course-content {
+        padding: 1.25rem;
+    }
+
+    .dashboard-sidebar {
+        padding: 1.5rem;
+    }
+}
+
+/* ===== MEDIUM DEVICES (768px - 991px) ===== */
+@media screen and (max-width: 991px) {
+    .container {
+        max-width: 720px;
+    }
+
+    h1.display-3 {
+        font-size: 2.5rem;
+    }
+
+    h1.display-4 {
+        font-size: 2.2rem;
+    }
+
+    h2.display-5 {
+        font-size: 1.8rem;
+    }
+
+    /* Navbar */
+    .navbar-collapse {
+        background: var(--bg-nav);
+        padding: 1rem;
+        border-radius: 15px;
+        margin-top: 1rem;
+        border: 1px solid var(--border-color);
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+
+    .nav-link {
+        padding: 0.75rem 1rem !important;
+        text-align: center;
+    }
+
+    .nav-link::after {
+        display: none;
+    }
+
+    .navbar-nav {
+        margin-bottom: 1rem;
+    }
+
+    .navbar .d-flex {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .navbar .btn {
+        width: 100%;
+        margin: 0 !important;
+    }
+
+    /* Hero Section */
+    .hero-section {
+        text-align: center;
+        padding: 3rem 0;
+    }
+
+    .hero-section .d-flex {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-section .btn {
+        min-width: 200px;
+    }
+
+    .hero-section .row.g-4 {
+        justify-content: center;
+    }
+
+    /* Course Cards */
+    .course-card {
+        margin-bottom: 1.5rem;
+    }
+
+    /* Dashboard */
+    .dashboard-sidebar {
+        position: static;
+        margin-bottom: 2rem;
+    }
+
+    .dashboard-menu {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .dashboard-menu li {
+        width: calc(50% - 0.25rem);
+        margin-bottom: 0;
+    }
+
+    .dashboard-menu a {
+        text-align: center;
+        padding: 0.75rem 0.5rem;
+    }
+
+    .dashboard-menu a:hover,
+    .dashboard-menu a.active {
+        transform: translateY(-3px);
+    }
+
+    .dashboard-menu i {
+        display: block;
+        margin: 0 auto 0.25rem;
+        width: auto;
+    }
+
+    /* Course Player */
+    .playlist-card {
+        position: static;
+        margin-top: 2rem;
+    }
+
+    .video-info h2 {
+        font-size: 1.5rem;
+    }
+
+    /* About Page */
+    .about-section {
+        text-align: center;
+    }
+
+    .about-section .row {
+        flex-direction: column-reverse;
+    }
+
+    .about-section img {
+        margin-bottom: 2rem;
+        max-width: 80%;
+    }
+
+    /* Footer */
+    .footer {
+        text-align: center;
+    }
+
+    .footer .col-md-4,
+    .footer .col-md-2 {
+        margin-bottom: 2rem;
+    }
+
+    .footer .input-group {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .footer ul {
+        padding: 0;
+    }
+
+    .footer ul li {
+        display: inline-block;
+        margin: 0 0.5rem;
+    }
+}
+
+/* ===== SMALL DEVICES (576px - 767px) ===== */
+@media screen and (max-width: 767px) {
+    .container {
+        max-width: 540px;
+    }
+
+    h1.display-3 {
+        font-size: 2.2rem;
+    }
+
+    h1.display-4 {
+        font-size: 2rem;
+    }
+
+    h2.display-5 {
+        font-size: 1.6rem;
+    }
+
+    /* Hero Section */
+    .hero-section {
+        padding: 2rem 0;
+    }
+
+    .hero-section .d-flex {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .hero-section .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .hero-section .row.g-4 {
+        margin-top: 2rem;
+    }
+
+    .hero-section .col-4 {
+        padding: 0 0.5rem;
+    }
+
+    .hero-section h3 {
+        font-size: 1.5rem;
+    }
+
+    /* Course Cards */
+    .course-card .course-image {
+        height: 180px;
+    }
+
+    .course-content h4 {
+        font-size: 1.1rem;
+    }
+
+    .course-content p {
+        font-size: 0.85rem;
+    }
+
+    /* Intro Cards */
+    .intro-card {
+        padding: 1.5rem;
+    }
+
+    .intro-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+
+    /* Intro Timeline */
+    .intro-timeline-item {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1.25rem;
+    }
+
+    .intro-timeline-number {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+
+    .intro-timeline-content h4 {
+        font-size: 1.1rem;
+    }
+
+    .intro-timeline-content p {
+        font-size: 0.9rem;
+    }
+
+    /* Course Preview */
+    .course-preview {
+        padding: 1.25rem;
+    }
+
+    .course-preview h4 {
+        font-size: 1rem;
+    }
+
+    .course-preview .col-6 {
+        width: 100%;
+    }
+
+    /* Auth Pages */
+    .auth-container {
+        padding: 1rem;
+    }
+
+    .auth-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .auth-header h2 {
+        font-size: 1.8rem;
+    }
+
+    /* Dashboard */
+    .dashboard-menu li {
+        width: 100%;
+    }
+
+    .stat-item {
+        font-size: 0.95rem;
+    }
+
+    .progress-card {
+        padding: 1.25rem;
+    }
+
+    .progress-card h6 {
+        font-size: 0.95rem;
+    }
+
+    /* Course Player */
+    .video-info h2 {
+        font-size: 1.3rem;
+    }
+
+    .video-info p {
+        font-size: 0.9rem;
+    }
+
+    .nav-tabs .nav-link {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    .tab-content {
+        padding: 1.25rem;
+    }
+
+    .lesson-item {
+        padding: 0.75rem;
+    }
+
+    .lesson-item span {
+        font-size: 0.9rem;
+    }
+
+    .lesson-item small {
+        font-size: 0.75rem;
+    }
+
+    /* Stats Section */
+    .stat-box {
+        padding: 1.5rem;
+    }
+
+    .stat-box h3 {
+        font-size: 2rem;
+    }
+
+    /* Team Section */
+    .team-card {
+        padding: 1.5rem;
+    }
+
+    .team-image {
+        width: 100px;
+        height: 100px;
+        font-size: 2.5rem;
+    }
+
+    .team-card h5 {
+        font-size: 1.1rem;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 2rem 0;
+    }
+
+    .footer h5 {
+        font-size: 1.3rem;
+    }
+
+    .footer h6 {
+        font-size: 1rem;
+    }
+
+    .footer ul li {
+        display: block;
+        margin: 0.5rem 0;
+    }
+
+    .footer .input-group {
+        max-width: 250px;
+    }
+
+    /* Theme Toggle */
+    .theme-toggle {
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+        bottom: 1.5rem;
+        right: 1.5rem;
+    }
+}
+
+/* ===== EXTRA SMALL DEVICES (below 576px) ===== */
+@media screen and (max-width: 575px) {
+    .container {
+        padding: 0 1.25rem;
+    }
+
+    h1.display-3 {
+        font-size: 2rem;
+    }
+
+    h1.display-4 {
+        font-size: 1.8rem;
+    }
+
+    h2.display-5 {
+        font-size: 1.5rem;
+    }
+
+    h3 {
+        font-size: 1.3rem;
+    }
+
+    h4 {
+        font-size: 1.1rem;
+    }
+
+    h5 {
+        font-size: 1rem;
+    }
+
+    h6 {
+        font-size: 0.9rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+    small {
+        font-size: 0.8rem;
+    }
+
+    /* Hero Section */
+    .hero-section .badge {
+        font-size: 0.8rem;
+        padding: 0.4rem 0.8rem;
+    }
+
+    .hero-section .col-4 h3 {
+        font-size: 1.2rem;
+    }
+
+    .hero-section .col-4 small {
+        font-size: 0.7rem;
+    }
+
+    /* Course Cards */
+    .course-card .course-image {
+        height: 160px;
+    }
+
+    .course-badge {
+        font-size: 0.7rem;
+        padding: 0.3rem 0.8rem;
+    }
+
+    .course-content {
+        padding: 1rem;
+    }
+
+    .course-content h4 {
+        font-size: 1rem;
+    }
+
+    .course-content p {
+        font-size: 0.8rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .course-content small {
+        font-size: 0.7rem;
+    }
+
+    .course-content .btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.85rem;
+    }
+
+    /* Intro Cards */
+    .intro-card {
+        padding: 1.25rem;
+    }
+
+    .intro-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }
+
+    .intro-card h4 {
+        font-size: 1rem;
+    }
+
+    .intro-card p {
+        font-size: 0.85rem;
+    }
+
+    /* Intro Timeline */
+    .intro-timeline-item {
+        padding: 1rem;
+    }
+
+    .intro-timeline-number {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+
+    .intro-timeline-content h4 {
+        font-size: 1rem;
+    }
+
+    .intro-timeline-content p {
+        font-size: 0.85rem;
+    }
+
+    .intro-timeline-content .tech-badge {
+        font-size: 0.7rem;
+        padding: 0.2rem 0.6rem;
+    }
+
+    .intro-timeline-content .btn-sm {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.8rem;
+    }
+
+    /* Course Preview */
+    .course-preview {
+        padding: 1rem;
+    }
+
+    .course-preview .d-flex i {
+        font-size: 2rem;
+    }
+
+    .course-preview h4 {
+        font-size: 0.95rem;
+    }
+
+    .course-preview small {
+        font-size: 0.7rem;
+    }
+
+    .course-preview .tech-badge {
+        font-size: 0.65rem;
+        padding: 0.2rem 0.5rem;
+    }
+
+    /* Auth Pages */
+    .auth-card {
+        padding: 1.5rem 1rem;
+    }
+
+    .auth-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .auth-header p {
+        font-size: 0.85rem;
+    }
+
+    .form-label {
+        font-size: 0.9rem;
+    }
+
+    .form-control {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .btn {
+        padding: 0.7rem 1.5rem;
+        font-size: 0.95rem;
+    }
+
+    /* Dashboard */
+    .dashboard-sidebar {
+        padding: 1.25rem;
+    }
+
+    .user-avatar {
+        width: 80px;
+        height: 80px;
+        font-size: 2.5rem;
+    }
+
+    .user-info h4 {
+        font-size: 1.1rem;
+    }
+
+    .user-info p {
+        font-size: 0.8rem;
+    }
+
+    .stat-item {
+        font-size: 0.9rem;
+    }
+
+    .alert-primary {
+        padding: 0.75rem;
+    }
+
+    .alert-primary h5 {
+        font-size: 0.95rem;
+    }
+
+    .progress-card {
+        padding: 1rem;
+    }
+
+    .progress-card h6 {
+        font-size: 0.9rem;
+    }
+
+    .progress-card .badge {
+        font-size: 0.7rem;
+        padding: 0.25rem 0.6rem;
+    }
+
+    .progress-card .btn-sm {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.8rem;
+    }
+
+    .certificate-card {
+        padding: 1.25rem;
+    }
+
+    .certificate-card h6 {
+        font-size: 1rem;
+    }
+
+    .certificate-card p {
+        font-size: 0.8rem;
+    }
+
+    .certificate-card small {
+        font-size: 0.7rem;
+    }
+
+    /* Course Player */
+    .video-info h2 {
+        font-size: 1.2rem;
+    }
+
+    .video-info p {
+        font-size: 0.85rem;
+    }
+
+    .nav-tabs .nav-link {
+        padding: 0.4rem 0.5rem;
+        font-size: 0.8rem;
+    }
+
+    .tab-content {
+        padding: 1rem;
+    }
+
+    .tab-content h5 {
+        font-size: 1rem;
+    }
+
+    .tab-content p {
+        font-size: 0.85rem;
+    }
+
+    .tab-content li {
+        font-size: 0.85rem;
+    }
+
+    .playlist-card {
+        padding: 1.25rem;
+    }
+
+    .playlist-card h5 {
+        font-size: 1.1rem;
+    }
+
+    .lesson-item {
+        padding: 0.6rem;
+    }
+
+    .lesson-item span {
+        font-size: 0.85rem;
+    }
+
+    .lesson-item small {
+        font-size: 0.7rem;
+    }
+
+    .lesson-item i {
+        font-size: 0.8rem;
+    }
+
+    .playlist-card .btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.85rem;
+    }
+
+    /* Stats Section */
+    .stat-box {
+        padding: 1.25rem;
+    }
+
+    .stat-box h3 {
+        font-size: 1.8rem;
+    }
+
+    .stat-box p {
+        font-size: 0.85rem;
+    }
+
+    /* Team Section */
+    .team-card {
+        padding: 1.25rem;
+    }
+
+    .team-image {
+        width: 80px;
+        height: 80px;
+        font-size: 2rem;
+    }
+
+    .team-card h5 {
+        font-size: 1rem;
+    }
+
+    .team-card p {
+        font-size: 0.8rem;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 1.5rem 0;
+    }
+
+    .footer h5 {
+        font-size: 1.2rem;
+    }
+
+    .footer h6 {
+        font-size: 0.95rem;
+    }
+
+    .footer p {
+        font-size: 0.85rem;
+    }
+
+    .footer a {
+        font-size: 0.85rem;
+    }
+
+    .footer .input-group {
+        max-width: 220px;
+    }
+
+    .footer .form-control {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    .footer .btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+    }
+
+    .footer small {
+        font-size: 0.75rem;
+    }
+
+    /* Theme Toggle */
+    .theme-toggle {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+        bottom: 1rem;
+        right: 1rem;
+    }
+
+    /* Utility Classes */
+    .btn-lg {
+        padding: 0.7rem 1.5rem;
+        font-size: 1rem;
+    }
+
+    .btn-sm {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.8rem;
+    }
+
+    .badge {
+        padding: 0.3rem 0.8rem;
+        font-size: 0.7rem;
+    }
+}
+
+/* ===== LANDSCAPE MODE ===== */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    .hero-section {
+        min-height: auto;
+        padding: 3rem 0;
+    }
+
+    .auth-container {
+        min-height: auto;
+        padding: 2rem 1rem;
+    }
+
+    .dashboard-container {
+        min-height: auto;
+    }
+
+    .player-container {
+        min-height: auto;
+    }
+
+    .video-wrapper {
+        padding-bottom: 40%;
+    }
+
+    .playlist {
+        max-height: 300px;
+    }
+}
+
+/* ===== HIGH DPI SCREENS ===== */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .course-image img {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+    .navbar,
+    .footer,
+    .theme-toggle,
+    .btn,
+    .course-card .btn {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    .course-card {
+        break-inside: avoid;
+        border: 1px solid #ddd;
+        box-shadow: none;
+    }
+
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+}

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaxsiy kabinet - ProFront Academy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ProFront Academy</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Bosh sahifa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="courses.html">Kurslar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Biz haqimizda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="dashboard.html">Shaxsiy kabinet</a>
+                    </li>
+                </ul>
+                <div class="d-flex" id="authButtons"></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="dashboard-container py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Chap panel - Foydalanuvchi ma'lumotlari -->
+                <div class="col-md-4 mb-4">
+                    <div class="dashboard-sidebar">
+                        <div class="user-info text-center mb-4">
+                            <div class="user-avatar mb-3">
+                                <i class="fas fa-user-circle fa-5x text-primary"></i>
+                            </div>
+                            <h4 id="userName">Foydalanuvchi</h4>
+                            <p class="text-secondary" id="userEmail">email@example.com</p>
+                            <p class="text-secondary small" id="memberSince"></p>
+                        </div>
+
+                        <div class="dashboard-stats mb-4">
+                            <div class="stat-item d-flex justify-content-between mb-3">
+                                <span>Kurslar:</span>
+                                <span class="fw-bold" id="enrolledCount">0</span>
+                            </div>
+                            <div class="stat-item d-flex justify-content-between mb-3">
+                                <span>Tugatilgan:</span>
+                                <span class="fw-bold" id="completedCount">0</span>
+                            </div>
+                            <div class="stat-item d-flex justify-content-between mb-3">
+                                <span>Jarayonda:</span>
+                                <span class="fw-bold" id="inProgressCount">0</span>
+                            </div>
+                            <div class="stat-item d-flex justify-content-between">
+                                <span>Sertifikatlar:</span>
+                                <span class="fw-bold" id="certificateCount">0</span>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-menu">
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><a href="#" class="active"><i class="fas fa-tachometer-alt me-2"></i>Asosiy</a></li>
+                                <li class="mb-2"><a href="#"><i class="fas fa-book me-2"></i>Mening kurslarim</a></li>
+                                <li class="mb-2"><a href="#" onclick="continueLearning()"><i class="fas fa-play-circle me-2"></i>Davom ettirish</a></li>
+                                <li class="mb-2"><a href="#"><i class="fas fa-certificate me-2"></i>Sertifikatlar</a></li>
+                                <li class="mb-2"><a href="#"><i class="fas fa-tasks me-2"></i>Testlar</a></li>
+                                <li class="mb-2"><a href="#"><i class="fas fa-user me-2"></i>Profil</a></li>
+                                <li class="mb-2"><a href="#"><i class="fas fa-cog me-2"></i>Sozlamalar</a></li>
+                                <li class="mb-2"><a href="#" onclick="logout()"><i class="fas fa-sign-out-alt me-2"></i>Chiqish</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- O'ng panel - Kurslar va progress -->
+                <div class="col-md-8">
+                    <!-- Xush kelibsiz xabari -->
+                    <div class="alert alert-primary mb-4" id="welcomeAlert">
+                        <h5 class="mb-0">Xush kelibsiz, <span id="welcomeName">Foydalanuvchi</span>!</h5>
+                    </div>
+
+                    <!-- Davom ettirish -->
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title mb-4">
+                                <i class="fas fa-play-circle text-primary me-2"></i>
+                                Davom ettirish
+                            </h5>
+                            <div class="progress-card" id="currentCourseContainer">
+                                <p class="text-secondary">Hozircha hech qanday kurs davom ettirilmagan</p>
+                                <a href="courses.html" class="btn btn-primary">Kurslarni ko'rish</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mening kurslarim -->
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title mb-4">
+                                <i class="fas fa-book text-primary me-2"></i>
+                                Mening kurslarim
+                            </h5>
+                            <div class="row" id="enrolledCoursesContainer">
+                                <div class="col-12 text-center py-4">
+                                    <p class="text-secondary">Siz hali hech qanday kursga yozilmagansiz</p>
+                                    <a href="courses.html" class="btn btn-outline-primary">Kurslarni ko'rish</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sertifikatlar -->
+                    <div class="card mt-4">
+                        <div class="card-body">
+                            <h5 class="card-title mb-4">
+                                <i class="fas fa-certificate text-primary me-2"></i>
+                                Sertifikatlar
+                            </h5>
+                            <div id="certificatesContainer">
+                                <p class="text-secondary">Hali hech qanday sertifikat yo'q</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5 class="gradient-text mb-3">ProFront Academy</h5>
+                    <p class="text-secondary">Frontend dasturlashni o'rganish uchun eng yaxshi platforma.</p>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="mb-3">Kurslar</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="courses.html" class="text-secondary">HTML5</a></li>
+                        <li class="mb-2"><a href="courses.html" class="text-secondary">CSS3</a></li>
+                        <li class="mb-2"><a href="courses.html" class="text-secondary">Bootstrap</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="mb-3">Sahifalar</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="about.html" class="text-secondary">Biz haqimizda</a></li>
+                        <li class="mb-2"><a href="dashboard.html" class="text-secondary">Shaxsiy kabinet</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="mb-3">Yangiliklarga obuna bo'ling</h6>
+                    <div class="input-group">
+                        <input type="email" class="form-control bg-dark border-secondary" placeholder="Email manzilingiz">
+                        <button class="btn btn-primary">Obuna</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center text-secondary">
+                <small>&copy; 2026 ProFront Academy. Barcha huquqlar himoyalangan.</small>
+            </div>
+        </div>
+    </footer>
+
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/course.js"></script>
+</body>
+</html>
